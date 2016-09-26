@@ -1,6 +1,6 @@
 # Models
 - [Person](Person)
-- Room
+- [Room](Room)
 - Membership
 - Message
 - Webhook
