@@ -38,7 +38,7 @@ end
 
 ### Models
 - [CiscoSpark::Person](Person)
-- `CiscoSpark::Room`
+- [CiscoSpark::Room](Room)
 - `CiscoSpark::Membership`
 - `CiscoSpark::Message`
 - `CiscoSpark::Webhook`
