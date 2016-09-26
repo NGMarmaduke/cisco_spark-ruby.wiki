@@ -1,5 +1,5 @@
 # Models
-- Person
+- [Person](Person)
 - Room
 - Membership
 - Message
