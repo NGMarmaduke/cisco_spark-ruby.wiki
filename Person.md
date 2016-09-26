@@ -41,7 +41,7 @@ Creates a resource with given attributes, returns an instance
 Accepts any parameters that the API allows.
 
 ```ruby
-person = CiscoSpark::Person.create(title: 'Ruby Room')
+person = CiscoSpark::Person.create(email: 'example@example.com')
 => #<CiscoSpark::Person>
 ```
 
