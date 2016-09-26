@@ -32,7 +32,7 @@ Fetches a single record for the given resource ID, returns an instance
 Accepts any parameters that the API allows.
 
 ```ruby
-person = CiscoSpark::Person.fetch('Y2lzY...', show_sip_address: true)
+person = CiscoSpark::Person.fetch('Y2lzY...', options_hash)
 => #<CiscoSpark::Person>
 ```
 
