@@ -37,7 +37,7 @@ end
 ```
 
 ### Models
-- `CiscoSpark::Person`
+- `[CiscoSpark::Person](Person)`
 - `CiscoSpark::Room`
 - `CiscoSpark::Membership`
 - `CiscoSpark::Message`
